@@ -1,0 +1,12 @@
+receptor = C:\docking\pdbqt\1A52_receptor.pdbqt
+ligand = C:\docking\pdbqt\catechin_minus.pdbqt
+center_x = 106.73
+center_y = 15.023
+center_z = 96.616
+size_x = 24
+size_y = 24
+size_z = 24
+exhaustiveness = 8
+num_modes = 9
+energy_range = 3
+out = C:\docking\run2_catechin_1A52\out.pdbqt

@@ -1,0 +1,13 @@
+receptor = C:\docking\pdbqt\5KIR_receptor.pdbqt
+ligand = C:\docking\pdbqt\catechin_minus.pdbqt
+center_x = 23.206
+center_y = 1.318
+center_z = 34.259
+size_x = 24
+size_y = 24
+size_z = 24
+exhaustiveness = 8
+num_modes = 9
+energy_range = 3
+out = C:\docking\run1\out.pdbqt
+log = C:\docking\run1\log.txt

@@ -1,0 +1,13 @@
+run,ligand,pdb,target,best_affinity_kcal_mol,pocket_ref,out_bytes,qc_pass
+run1_catechin_5KIR,catechin_minus,5KIR,PTGS2,-9.4,RCX/rofecoxib,26757,True
+run2_catechin_1A52,catechin_minus,1A52,ESR1,-8.2,EST/estradiol,26757,True
+run3_catechin_2PRG,catechin_minus,2PRG,PPARG,-7.6,BRL/rosiglitazone-like,26757,True
+run4_catechin_1UY6,catechin_minus,1UY6,HSP90AA1,-9.2,PU3,26757,True
+run5_ethyl_brevifolincarboxylate_5KIR,ethyl_brevifolincarboxylate,5KIR,PTGS2,-9.2,RCX/rofecoxib,21182,True
+run6_ethyl_brevifolincarboxylate_1A52,ethyl_brevifolincarboxylate,1A52,ESR1,-8.0,EST/estradiol,27234,True
+run7_ethyl_brevifolincarboxylate_2PRG,ethyl_brevifolincarboxylate,2PRG,PPARG,-7.5,BRL/rosiglitazone-like,27234,True
+run8_ethyl_brevifolincarboxylate_1UY6,ethyl_brevifolincarboxylate,1UY6,HSP90AA1,-8.7,PU3,27234,True
+run9_phyllanthin_5KIR,phyllanthin,5KIR,PTGS2,-6.4,RCX/rofecoxib,37638,True
+run10_phyllanthin_1A52,phyllanthin,1A52,ESR1,-6.9,EST/estradiol,37638,True
+run11_phyllanthin_2PRG,phyllanthin,2PRG,PPARG,-8.1,BRL/rosiglitazone-like,37638,True
+run12_phyllanthin_1UY6,phyllanthin,1UY6,HSP90AA1,-8.1,PU3,37638,True

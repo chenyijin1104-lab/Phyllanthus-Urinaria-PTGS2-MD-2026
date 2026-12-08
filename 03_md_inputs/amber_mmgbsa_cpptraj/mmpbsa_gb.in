@@ -1,0 +1,7 @@
+&general
+  startframe=1, endframe=101, interval=1,
+  verbose=2, keep_files=1,
+/
+&gb
+  igb=2, saltcon=0.150, surften=0.0072,
+/

@@ -1,0 +1,12 @@
+receptor = C:\docking\pdbqt\2PRG_receptor.pdbqt
+ligand = C:\docking\pdbqt\catechin_minus.pdbqt
+center_x = 49.721
+center_y = -36.983
+center_z = 19.295
+size_x = 24
+size_y = 24
+size_z = 24
+exhaustiveness = 8
+num_modes = 9
+energy_range = 3
+out = C:\docking\run3_catechin_2PRG\out.pdbqt

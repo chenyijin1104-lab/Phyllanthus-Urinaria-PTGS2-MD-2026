@@ -1,0 +1,5 @@
+parm complex_dry.prmtop
+trajin md_complex_clean.xtc 1001 5001 40
+trajout frames_101.nc netcdf
+run
+quit

@@ -1,0 +1,655 @@
+{
+  "Primary_5376_GeneCards_OMIM_DisGeNET": {
+    "All_31": {
+      "overlap": 25,
+      "n_query": 31,
+      "pct": 80.65,
+      "n_dis": 5376,
+      "OR": 11.73,
+      "FE": 3.07,
+      "P": 3.912e-10,
+      "genes": [
+        "AR",
+        "CA2",
+        "CA9",
+        "CALM1",
+        "CAT",
+        "DPP4",
+        "ESR1",
+        "FASN",
+        "FOS",
+        "HAS2",
+        "HSD17B2",
+        "HSP90AA1",
+        "HTR1A",
+        "IGF1R",
+        "JUN",
+        "MAP2K1",
+        "NR3C1",
+        "PPARG",
+        "PRKACA",
+        "PTGS1",
+        "PTGS2",
+        "PTPN1",
+        "RXRA",
+        "SHBG",
+        "TTR"
+      ]
+    },
+    "TCMSP_only_16": {
+      "overlap": 14,
+      "n_query": 16,
+      "pct": 87.5,
+      "n_dis": 5376,
+      "OR": 19.66,
+      "FE": 3.33,
+      "P": 5.12e-07,
+      "genes": [
+        "AR",
+        "CALM1",
+        "CAT",
+        "DPP4",
+        "ESR1",
+        "FASN",
+        "HAS2",
+        "HSP90AA1",
+        "PPARG",
+        "PRKACA",
+        "PTGS1",
+        "PTGS2",
+        "PTPN1",
+        "RXRA"
+      ]
+    },
+    "SwissTarget_only_16": {
+      "overlap": 12,
+      "n_query": 16,
+      "pct": 75.0,
+      "n_dis": 5376,
+      "OR": 8.42,
+      "FE": 2.85,
+      "P": 6.532e-05,
+      "genes": [
+        "CA2",
+        "CA9",
+        "FOS",
+        "HSD17B2",
+        "HTR1A",
+        "IGF1R",
+        "JUN",
+        "MAP2K1",
+        "NR3C1",
+        "PTGS2",
+        "SHBG",
+        "TTR"
+      ]
+    }
+  },
+  "Independent_OpenTargets_HP_0001395_HepaticFibrosis": {
+    "All_31": {
+      "overlap": 25,
+      "n_query": 31,
+      "pct": 80.65,
+      "n_dis": 3931,
+      "OR": 17.61,
+      "FE": 4.19,
+      "P": 2.576e-13,
+      "genes": [
+        "ALOX15",
+        "AR",
+        "CA9",
+        "CAT",
+        "DPP4",
+        "ESR1",
+        "FASN",
+        "FOS",
+        "HAS2",
+        "HSD17B1",
+        "HSD17B2",
+        "HSP90AA1",
+        "HTR1A",
+        "IGF1R",
+        "JUN",
+        "MAP2K1",
+        "NR3C1",
+        "PPARG",
+        "PRKACA",
+        "PTGS1",
+        "PTGS2",
+        "PTPN1",
+        "RXRA",
+        "SHBG",
+        "TTR"
+      ]
+    },
+    "TCMSP_only_16": {
+      "overlap": 13,
+      "n_query": 16,
+      "pct": 81.25,
+      "n_dis": 3931,
+      "OR": 18.26,
+      "FE": 4.22,
+      "P": 1.507e-07,
+      "genes": [
+        "AR",
+        "CAT",
+        "DPP4",
+        "ESR1",
+        "FASN",
+        "HAS2",
+        "HSP90AA1",
+        "PPARG",
+        "PRKACA",
+        "PTGS1",
+        "PTGS2",
+        "PTPN1",
+        "RXRA"
+      ]
+    },
+    "SwissTarget_only_16": {
+      "overlap": 13,
+      "n_query": 16,
+      "pct": 81.25,
+      "n_dis": 3931,
+      "OR": 18.26,
+      "FE": 4.22,
+      "P": 1.507e-07,
+      "genes": [
+        "ALOX15",
+        "CA9",
+        "FOS",
+        "HSD17B1",
+        "HSD17B2",
+        "HTR1A",
+        "IGF1R",
+        "JUN",
+        "MAP2K1",
+        "NR3C1",
+        "PTGS2",
+        "SHBG",
+        "TTR"
+      ]
+    },
+    "Core11_scores": {
+      "AR": 0.0881,
+      "ESR1": 0.0828,
+      "FOS": 0.0146,
+      "HSP90AA1": 0.0229,
+      "IGF1R": 0.0269,
+      "JUN": 0.0416,
+      "MAP2K1": 0.0114,
+      "NR3C1": 0.0192,
+      "PPARG": 0.3065,
+      "PRKACA": 0.0035,
+      "PTGS2": 0.0859
+    },
+    "Canonical7_scores": {
+      "TGFB1": 0.1169,
+      "TGFBR1": 0.0369,
+      "TGFBR2": 0.0534,
+      "SMAD2": 0.0478,
+      "SMAD3": 0.0775,
+      "COL1A1": 0.0336,
+      "ACTA2": 0.0263
+    }
+  },
+  "Independent_OpenTargets_MONDO_0005155_Cirrhosis": {
+    "All_31": {
+      "overlap": 23,
+      "n_query": 31,
+      "pct": 74.19,
+      "n_dis": 4707,
+      "OR": 9.65,
+      "FE": 3.22,
+      "P": 2.237e-09,
+      "genes": [
+        "ALOX15",
+        "AR",
+        "CA1",
+        "CA2",
+        "CA9",
+        "CALM1",
+        "CAT",
+        "DPP4",
+        "ESR1",
+        "FASN",
+        "FOS",
+        "HSP90AA1",
+        "HTR1A",
+        "IGF1R",
+        "JUN",
+        "NR3C1",
+        "PPARG",
+        "PRKACA",
+        "PTGS1",
+        "PTGS2",
+        "RXRA",
+        "SHBG",
+        "TTR"
+      ]
+    },
+    "TCMSP_only_16": {
+      "overlap": 12,
+      "n_query": 16,
+      "pct": 75.0,
+      "n_dis": 4707,
+      "OR": 10.05,
+      "FE": 3.26,
+      "P": 1.546e-05,
+      "genes": [
+        "AR",
+        "CALM1",
+        "CAT",
+        "DPP4",
+        "ESR1",
+        "FASN",
+        "HSP90AA1",
+        "PPARG",
+        "PRKACA",
+        "PTGS1",
+        "PTGS2",
+        "RXRA"
+      ]
+    },
+    "SwissTarget_only_16": {
+      "overlap": 12,
+      "n_query": 16,
+      "pct": 75.0,
+      "n_dis": 4707,
+      "OR": 10.05,
+      "FE": 3.26,
+      "P": 1.546e-05,
+      "genes": [
+        "ALOX15",
+        "CA1",
+        "CA2",
+        "CA9",
+        "FOS",
+        "HTR1A",
+        "IGF1R",
+        "JUN",
+        "NR3C1",
+        "PTGS2",
+        "SHBG",
+        "TTR"
+      ]
+    },
+    "Core11_scores": {
+      "AR": 0.0213,
+      "ESR1": 0.1171,
+      "FOS": 0.0099,
+      "HSP90AA1": 0.0091,
+      "IGF1R": 0.0289,
+      "JUN": 0.0141,
+      "MAP2K1": null,
+      "NR3C1": 0.2243,
+      "PPARG": 0.4164,
+      "PRKACA": 0.0037,
+      "PTGS2": 0.119
+    },
+    "Canonical7_scores": {
+      "TGFB1": 0.1004,
+      "TGFBR1": 0.0763,
+      "TGFBR2": 0.0788,
+      "SMAD2": 0.0121,
+      "SMAD3": 0.0269,
+      "COL1A1": 0.0254,
+      "ACTA2": 0.0123
+    }
+  },
+  "Independent_OpenTargets_Union_HP_or_MONDO": {
+    "All_31": {
+      "overlap": 28,
+      "n_query": 31,
+      "pct": 90.32,
+      "n_dis": 5993,
+      "OR": 22.6,
+      "FE": 3.08,
+      "P": 1.913e-12,
+      "genes": [
+        "ALOX15",
+        "AR",
+        "CA1",
+        "CA2",
+        "CA9",
+        "CALM1",
+        "CAT",
+        "DPP4",
+        "ESR1",
+        "FASN",
+        "FOS",
+        "HAS2",
+        "HSD17B1",
+        "HSD17B2",
+        "HSP90AA1",
+        "HTR1A",
+        "IGF1R",
+        "JUN",
+        "MAP2K1",
+        "NR3C1",
+        "PPARG",
+        "PRKACA",
+        "PTGS1",
+        "PTGS2",
+        "PTPN1",
+        "RXRA",
+        "SHBG",
+        "TTR"
+      ]
+    },
+    "TCMSP_only_16": {
+      "overlap": 14,
+      "n_query": 16,
+      "pct": 87.5,
+      "n_dis": 5993,
+      "OR": 16.91,
+      "FE": 2.98,
+      "P": 2.176e-06,
+      "genes": [
+        "AR",
+        "CALM1",
+        "CAT",
+        "DPP4",
+        "ESR1",
+        "FASN",
+        "HAS2",
+        "HSP90AA1",
+        "PPARG",
+        "PRKACA",
+        "PTGS1",
+        "PTGS2",
+        "PTPN1",
+        "RXRA"
+      ]
+    },
+    "SwissTarget_only_16": {
+      "overlap": 15,
+      "n_query": 16,
+      "pct": 93.75,
+      "n_dis": 5993,
+      "OR": 36.25,
+      "FE": 3.2,
+      "P": 1.166e-07,
+      "genes": [
+        "ALOX15",
+        "CA1",
+        "CA2",
+        "CA9",
+        "FOS",
+        "HSD17B1",
+        "HSD17B2",
+        "HTR1A",
+        "IGF1R",
+        "JUN",
+        "MAP2K1",
+        "NR3C1",
+        "PTGS2",
+        "SHBG",
+        "TTR"
+      ]
+    },
+    "Core11_overlap": [
+      "AR",
+      "ESR1",
+      "FOS",
+      "HSP90AA1",
+      "IGF1R",
+      "JUN",
+      "MAP2K1",
+      "NR3C1",
+      "PPARG",
+      "PRKACA",
+      "PTGS2"
+    ],
+    "Canonical7_overlap": [
+      "ACTA2",
+      "COL1A1",
+      "SMAD2",
+      "SMAD3",
+      "TGFB1",
+      "TGFBR1",
+      "TGFBR2"
+    ]
+  },
+  "PubChem_BioAssay": {
+    "(-)-Catechin [CID 73160]": {
+      "total_records": 87,
+      "active_records": 6,
+      "active_assays": [
+        {
+          "AID": "311280",
+          "GeneID": "4986",
+          "Val_uM": "3.6",
+          "Metric": "Ke",
+          "Assay": "Antagonist activity at human kappa opioid receptor expressed in CHO cells by [35S]GTP-gamma-S a",
+          "PMID": "17685652"
+        },
+        {
+          "AID": "311281",
+          "GeneID": "4988",
+          "Val_uM": "2.4",
+          "Metric": "Ke",
+          "Assay": "Antagonist activity at human mu opioid receptor expressed in CHO cells by [35S]GTP-gamma-S assa",
+          "PMID": "17685652"
+        },
+        {
+          "AID": "311282",
+          "GeneID": "4985",
+          "Val_uM": "1.77",
+          "Metric": "Ke",
+          "Assay": "Antagonist activity at human delta opioid receptor expressed in CHO cells by [35S]GTPgammaS ass",
+          "PMID": "17685652"
+        },
+        {
+          "AID": "333439",
+          "GeneID": "443551",
+          "Val_uM": "5.3",
+          "Metric": "IC50",
+          "Assay": "Inhibition of peroxidase activity of COX1 in heep seminal vesicle by TMPD assay",
+          "PMID": "15568761"
+        },
+        {
+          "AID": "772994",
+          "GeneID": "",
+          "Val_uM": "2.2",
+          "Metric": "Activity",
+          "Assay": "Relative antioxidant activity assessed as resorcinol equivalents of hydroperoxyl scavenging act",
+          "PMID": "23994869"
+        },
+        {
+          "AID": "2132370",
+          "GeneID": "",
+          "Val_uM": "0.77",
+          "Metric": "IC50",
+          "Assay": "Inhibition of recombinant rat liver arginase",
+          "PMID": "37257213"
+        }
+      ]
+    },
+    "(+)-Catechin [CID 9064]": {
+      "total_records": 1063,
+      "active_records": 52,
+      "active_assays": [
+        {
+          "AID": "429",
+          "GeneID": "3326",
+          "Val_uM": "",
+          "Metric": "",
+          "Assay": "HTS for Tumor Hsp90 Inhibitors",
+          "PMID": ""
+        },
+        {
+          "AID": "429",
+          "GeneID": "3320",
+          "Val_uM": "",
+          "Metric": "",
+          "Assay": "HTS for Tumor Hsp90 Inhibitors",
+          "PMID": ""
+        },
+        {
+          "AID": "1195",
+          "GeneID": "",
+          "Val_uM": "",
+          "Metric": "",
+          "Assay": "DSSTox (FDAMDD) FDA Maximum (Recommended) Daily Dose Database",
+          "PMID": ""
+        },
+        {
+          "AID": "2147",
+          "GeneID": "",
+          "Val_uM": "14.1254",
+          "Metric": "Potency",
+          "Assay": "qHTS Assay for Inhibitors of  Human Jumonji Domain Containing 2E (JMJD2E)",
+          "PMID": ""
+        },
+        {
+          "AID": "2147",
+          "GeneID": "",
+          "Val_uM": "25.1189",
+          "Metric": "Potency",
+          "Assay": "qHTS Assay for Inhibitors of  Human Jumonji Domain Containing 2E (JMJD2E)",
+          "PMID": ""
+        },
+        {
+          "AID": "2517",
+          "GeneID": "",
+          "Val_uM": "11.2202",
+          "Metric": "Potency",
+          "Assay": "qHTS Assay for Inhibitors of the Human Apurinic/apyrimidinic Endonuclease 1 (APE1)",
+          "PMID": ""
+        },
+        {
+          "AID": "311280",
+          "GeneID": "4986",
+          "Val_uM": "0.32",
+          "Metric": "Ke",
+          "Assay": "Antagonist activity at human kappa opioid receptor expressed in CHO cells by [35S]GTP-gamma-S a",
+          "PMID": "17685652"
+        },
+        {
+          "AID": "311282",
+          "GeneID": "4985",
+          "Val_uM": "1.18",
+          "Metric": "Ke",
+          "Assay": "Antagonist activity at human delta opioid receptor expressed in CHO cells by [35S]GTPgammaS ass",
+          "PMID": "17685652"
+        },
+        {
+          "AID": "311581",
+          "GeneID": "",
+          "Val_uM": "2.31",
+          "Metric": "IC50",
+          "Assay": "Antioxidant activity assessed as superoxide anion radical scavenging activity",
+          "PMID": "17907781"
+        },
+        {
+          "AID": "333439",
+          "GeneID": "443551",
+          "Val_uM": "4.1",
+          "Metric": "IC50",
+          "Assay": "Inhibition of peroxidase activity of COX1 in heep seminal vesicle by TMPD assay",
+          "PMID": "15568761"
+        },
+        {
+          "AID": "339056",
+          "GeneID": "",
+          "Val_uM": "2.75",
+          "Metric": "ID50",
+          "Assay": "Inhibition of Moloney murine leukemia virus reverse transcriptase using (riboadenylic acid)n(de",
+          "PMID": "1378087"
+        },
+        {
+          "AID": "339057",
+          "GeneID": "",
+          "Val_uM": "2.86",
+          "Metric": "ID50",
+          "Assay": "Inhibition of Moloney murine leukemia virus reverse transcriptase using (ribocytidylic acid)n(d",
+          "PMID": "1378087"
+        },
+        {
+          "AID": "399341",
+          "GeneID": "",
+          "Val_uM": "1.61",
+          "Metric": "IC50",
+          "Assay": "Antioxidant activity assessed as superoxide-scavenging activity by nitrite method",
+          "PMID": "9461655"
+        },
+        {
+          "AID": "456188",
+          "GeneID": "",
+          "Val_uM": "2.9",
+          "Metric": "IC50",
+          "Assay": "Inhibition of beta amyloid (1 to 40) fibril formation by thioflavin T staining-based binding as",
+          "PMID": "19931462"
+        },
+        {
+          "AID": "456189",
+          "GeneID": "",
+          "Val_uM": "5.3",
+          "Metric": "IC50",
+          "Assay": "Inhibition of beta amyloid (1 to 42) fibril formation by thioflavin T staining-based binding as",
+          "PMID": "19931462"
+        },
+        {
+          "AID": "485314",
+          "GeneID": "5423",
+          "Val_uM": "12.5893",
+          "Metric": "Potency",
+          "Assay": "qHTS Assay for Inhibitors of DNA Polymerase Beta",
+          "PMID": ""
+        },
+        {
+          "AID": "488816",
+          "GeneID": "2237",
+          "Val_uM": "4.7444",
+          "Metric": "Potency",
+          "Assay": "qHTS Validation Assay for the Inhibitors of Human Flap endonuclease 1 (FEN1)",
+          "PMID": ""
+        },
+        {
+          "AID": "504332",
+          "GeneID": "",
+          "Val_uM": "28.1838",
+          "Metric": "Potency",
+          "Assay": "qHTS Assay for Inhibitors of Histone Lysine Methyltransferase G9a",
+          "PMID": ""
+        },
+        {
+          "AID": "588591",
+          "GeneID": "5429",
+          "Val_uM": "28.1838",
+          "Metric": "Potency",
+          "Assay": "qHTS for Inhibitors of Polymerase Eta",
+          "PMID": ""
+        },
+        {
+          "AID": "588795",
+          "GeneID": "2237",
+          "Val_uM": "4.7444",
+          "Metric": "Potency",
+          "Assay": "qHTS Assay for the Inhibitors of Human Flap endonuclease 1 (FEN1).",
+          "PMID": ""
+        }
+      ]
+    },
+    "EBC [CID 5487248]": {
+      "total_records": 4,
+      "active_records": 1,
+      "active_assays": [
+        {
+          "AID": "445517",
+          "GeneID": "",
+          "Val_uM": "8",
+          "Metric": "IC50",
+          "Assay": "Inhibition of Trypanosoma cruzi recombinant triosephosphate isomerase after 2 hrs",
+          "PMID": "19733070"
+        }
+      ]
+    },
+    "Phyllanthin [CID 358901]": {
+      "total_records": 61,
+      "active_records": 0,
+      "active_assays": []
+    }
+  }
+}

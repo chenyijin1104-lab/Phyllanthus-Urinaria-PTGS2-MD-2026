@@ -1,0 +1,11 @@
+residue,pKa_chainA,pKa_chainB,model_pKa,assigned_state_pH7_4,structural_role
+HIS90,3.57,4.45,6.5,HIE (neutral),Selectivity pocket H-bond donor/acceptor
+ARG120,14.13,14.55,12.5,ARG (+1),Channel constriction gate cationic anchor
+HIS207,1.19,1.6,6.5,HIE (neutral),Distal peroxidase catalytic histidine
+TYR348,17.43,17.47,10.0,TYR (neutral),Hydrophobic channel H-bond partner to Tyr385
+TYR355,11.54,11.33,10.0,TYR (neutral),Constriction gate phenolic barrier
+TYR385,13.29,13.03,10.0,TYR (neutral),Catalytic radical-forming tyrosine at channel apex
+HIS386,1.76,2.21,6.5,HIE (neutral),Peroxidase-cyclooxygenase bridging histidine
+HIS388,-0.83,-0.87,6.5,"HID (neutral, NE2->Fe)",Proximal axial Fe(III)-Heme coordinating ligand
+ARG513,11.66,12.56,12.5,ARG (+1),COX-2 side-pocket cationic determinant
+GLU524,2.91,3.58,4.5,GLU (-1),Constriction gate salt-bridge partner

@@ -1,0 +1,4 @@
+Holoenzyme_Complex,Dimer_BB_RMSD_A,Heme_RMSD_A,LigA_RMSD_A,LigB_RMSD_A,HB_A,HB_B,ProtA_igb2,ProtB_igb2,Dual_Mean_igb2,ProtA_igb5,ProtB_igb5,Dual_Mean_igb5
+(−)-Catechin-5KIR Dimer + 2 Fe(III)-Heme,1.47,1.251,1.481,1.742,2.281,1.92,-19.1504,-16.6168,-17.884,-25.4649,-22.2152,-23.84
+EBC-5KIR Dimer + 2 Fe(III)-Heme,1.296,1.731,1.563,2.864,0.433,0.635,-23.5754,-24.7987,-24.187,-22.4691,-24.0775,-23.273
+Celecoxib-5KIR Dimer + 2 Fe(III)-Heme,1.362,1.424,0.79,1.028,2.36,2.297,-42.567,-41.9739,-42.27,-48.5124,-47.1333,-47.823

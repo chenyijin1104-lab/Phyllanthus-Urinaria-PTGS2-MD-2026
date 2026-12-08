@@ -1,0 +1,60 @@
+Ferric-high-spin Fe(III)-protoporphyrin IX with axial His388(HID) NE2 coordination
+MASS
+fe  55.85
+
+BOND
+fe-nc 100.000   2.000
+fe-nd 100.000   2.000
+NB-fe  65.000   2.120
+cg-ha 341.500   1.089
+
+ANGLE
+nc-fe-nd  132.000  85.521
+fe-nc-cc  100.000 125.320
+fe-nd-cd  100.000 125.320
+nc-fe-nc   38.000 147.303
+nd-fe-nd   38.000 147.778
+NB-fe-nc   50.000  90.000
+NB-fe-nd   50.000  90.000
+CR-NB-fe   50.000 125.000
+CV-NB-fe   50.000 125.000
+cc-cc-cg   65.600 123.920
+cd-cd-cg   65.600 123.920
+nc-cc-cg   68.500 123.000
+nd-cd-cg   68.500 123.000
+ha-cc-ha   38.000 117.650
+ha-cd-ha   38.000 117.650
+cc-cg-ha   46.600 123.740
+cd-cg-ha   46.600 123.740
+cd-cg-cc   63.800 130.920
+
+DIHEDRAL
+X -NB-fe-X   1     0.000       0.000       2.000
+X -CR-NB-X   2    10.000     180.000       2.000
+X -CV-NB-X   2    10.000     180.000       2.000
+X -cc-c3-X   3     0.000     180.000       2.000
+X -cd-c3-X   3     0.000     180.000       2.000
+X -cg-cc-X   4    16.000     180.000       2.000
+X -cg-cd-X   4    16.000     180.000       2.000
+cg-cc-nc-fe  1     0.000     180.000       2.000
+cg-cd-nd-fe  1     0.000     180.000       2.000
+cc-cc-nc-fe  1     0.000     180.000       2.000
+cd-cd-nd-fe  1     0.000     180.000       2.000
+nd-fe-nc-cc  1     0.000     180.000       2.000
+nc-fe-nd-cd  1     0.000     180.000       2.000
+cc-nc-fe-nc  1     1.600     180.000       2.000
+cd-nd-fe-nd  1     1.600     180.000       2.000
+cc-nc-fe-NB  1     0.000     180.000       2.000
+cd-nd-fe-NB  1     0.000     180.000       2.000
+
+IMPROPER
+cc-cd-cg-ha         1.1          180.0         2.0
+X -X -cg-ha         1.1          180.0         2.0
+X -X -cc-X          1.1          180.0         2.0
+X -X -cd-X          1.1          180.0         2.0
+cc-cc-nc-fe         1.1          180.0         2.0
+cd-cd-nd-fe         1.1          180.0         2.0
+c3-o -c -o         10.5          180.0         2.0
+
+NONBON
+fe 1.8000 0.0100 1.0

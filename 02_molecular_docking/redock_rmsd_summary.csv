@@ -1,0 +1,5 @@
+pdb,cognate,target,mode1_affinity_kcal_mol,mode1_rmsd_A,mode1_rmsd_minimize_A,best_mode_by_rmsd,best_mode_affinity_kcal_mol,best_mode_rmsd_A,success_mode1_lt2A,vina,rmsd_tool,grid
+5KIR,RCX,PTGS2,-10.216,0.924,0.816,1,-10.216,0.924,True,AutoDock Vina 1.2.5,Open Babel obrms (heavy-atom; -m = minimum/symmetry),24 A on cognate centroid; exhaustiveness=8 (same as main docking)
+1A52,EST,ESR1,-10.644,0.443,0.000,1,-10.644,0.443,True,AutoDock Vina 1.2.5,Open Babel obrms (heavy-atom; -m = minimum/symmetry),24 A on cognate centroid; exhaustiveness=8 (same as main docking)
+2PRG,BRL,PPARG,-8.101,2.863,1.007,1,-8.101,2.863,False,AutoDock Vina 1.2.5,Open Babel obrms (heavy-atom; -m = minimum/symmetry),24 A on cognate centroid; exhaustiveness=8 (same as main docking)
+1UY6,PU3,HSP90AA1,-7.937,0.824,0.638,1,-7.937,0.824,True,AutoDock Vina 1.2.5,Open Babel obrms (heavy-atom; -m = minimum/symmetry),24 A on cognate centroid; exhaustiveness=8 (same as main docking)

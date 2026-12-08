@@ -1,0 +1,23 @@
+# Large binary MD trajectories & archives (deposited separately via Zenodo upon acceptance)
+*.xtc
+*.trr
+*.edr
+*.cpt
+*.tpr
+*.mdcrd
+*.tar.gz
+*.zip
+
+# Unpublished manuscripts & local office files
+*.docx
+*.pdf
+~$*
+
+# Python & IDE caches
+__pycache__/
+*.py[cod]
+.venv/
+.env
+figures_reproduced/
+.DS_Store
+Thumbs.db

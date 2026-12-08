@@ -1,0 +1,96 @@
+{
+  "source_pdb": "5KIR (human COX-2 homodimer, Chain A + Chain B)",
+  "propka_version": "3.5.1",
+  "target_pH": 7.4,
+  "holoenzyme_topology_summary": {
+    "protomer_A_residues": 551,
+    "protomer_B_residues": 551,
+    "disulfide_bonds_total": 10,
+    "ca_rmsd_chainA_to_chainB_A": 0.241,
+    "tip3p_waters": 38616,
+    "physiological_nacl_015M_pairs": 104,
+    "total_solvated_atoms_cat_ebc": 133298
+  },
+  "active_site_pka_audit": [
+    {
+      "residue": "HIS90",
+      "pKa_chainA": 3.57,
+      "pKa_chainB": 4.45,
+      "model_pKa": 6.5,
+      "assigned_state_pH7_4": "HIE (neutral)",
+      "structural_role": "Selectivity pocket H-bond donor/acceptor"
+    },
+    {
+      "residue": "ARG120",
+      "pKa_chainA": 14.13,
+      "pKa_chainB": 14.55,
+      "model_pKa": 12.5,
+      "assigned_state_pH7_4": "ARG (+1)",
+      "structural_role": "Channel constriction gate cationic anchor"
+    },
+    {
+      "residue": "HIS207",
+      "pKa_chainA": 1.19,
+      "pKa_chainB": 1.6,
+      "model_pKa": 6.5,
+      "assigned_state_pH7_4": "HIE (neutral)",
+      "structural_role": "Distal peroxidase catalytic histidine"
+    },
+    {
+      "residue": "TYR348",
+      "pKa_chainA": 17.43,
+      "pKa_chainB": 17.47,
+      "model_pKa": 10.0,
+      "assigned_state_pH7_4": "TYR (neutral)",
+      "structural_role": "Hydrophobic channel H-bond partner to Tyr385"
+    },
+    {
+      "residue": "TYR355",
+      "pKa_chainA": 11.54,
+      "pKa_chainB": 11.33,
+      "model_pKa": 10.0,
+      "assigned_state_pH7_4": "TYR (neutral)",
+      "structural_role": "Constriction gate phenolic barrier"
+    },
+    {
+      "residue": "TYR385",
+      "pKa_chainA": 13.29,
+      "pKa_chainB": 13.03,
+      "model_pKa": 10.0,
+      "assigned_state_pH7_4": "TYR (neutral)",
+      "structural_role": "Catalytic radical-forming tyrosine at channel apex"
+    },
+    {
+      "residue": "HIS386",
+      "pKa_chainA": 1.76,
+      "pKa_chainB": 2.21,
+      "model_pKa": 6.5,
+      "assigned_state_pH7_4": "HIE (neutral)",
+      "structural_role": "Peroxidase-cyclooxygenase bridging histidine"
+    },
+    {
+      "residue": "HIS388",
+      "pKa_chainA": -0.83,
+      "pKa_chainB": -0.87,
+      "model_pKa": 6.5,
+      "assigned_state_pH7_4": "HID (neutral, NE2->Fe)",
+      "structural_role": "Proximal axial Fe(III)-Heme coordinating ligand"
+    },
+    {
+      "residue": "ARG513",
+      "pKa_chainA": 11.66,
+      "pKa_chainB": 12.56,
+      "model_pKa": 12.5,
+      "assigned_state_pH7_4": "ARG (+1)",
+      "structural_role": "COX-2 side-pocket cationic determinant"
+    },
+    {
+      "residue": "GLU524",
+      "pKa_chainA": 2.91,
+      "pKa_chainB": 3.58,
+      "model_pKa": 4.5,
+      "assigned_state_pH7_4": "GLU (-1)",
+      "structural_role": "Constriction gate salt-bridge partner"
+    }
+  ]
+}

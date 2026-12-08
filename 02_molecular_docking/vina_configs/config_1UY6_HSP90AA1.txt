@@ -1,0 +1,12 @@
+receptor = C:\docking\pdbqt\1UY6_receptor.pdbqt
+ligand = C:\docking\pdbqt\catechin_minus.pdbqt
+center_x = 3.4
+center_y = 11.18
+center_z = 24.857
+size_x = 24
+size_y = 24
+size_z = 24
+exhaustiveness = 8
+num_modes = 9
+energy_range = 3
+out = C:\docking\run4_catechin_1UY6\out.pdbqt

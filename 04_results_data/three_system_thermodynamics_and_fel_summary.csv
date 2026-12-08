@@ -1,0 +1,4 @@
+System,dE_vdW_Mean,dE_vdW_SD,dE_elec_Mean,dE_elec_SD,dG_GB_Mean,dG_GB_SD,dG_SA_Mean,dG_SA_SD,dG_bind_Mean,dG_bind_SD,Top5_Hotspots_kcal_mol,FEL_Global_Min_PC1_A,FEL_Global_Min_PC2_A,FEL_Basin_le_1p0_kcal_Pct,FEL_Basin_le_1p5_kcal_Pct,Pocket_DCCM_OffDiag_Cij,Selectivity_Loop_480_505_OffDiag_Cij
+(-)-Catechin - PTGS2,-36.83,2.69,-25.15,5.13,38.0,2.93,-3.9,0.28,-27.88,2.93,Val491/Can523(-2.49); Leu320/Can352(-2.44); Met490/Can522(-2.06); Ser321/Can353(-1.52); Ala495/Can527(-1.33),2.37,-6.09,77.7,94.7,0.188,0.304
+EBC - PTGS2,-42.2481,1.9608,-17.6143,4.988,38.1109,3.7314,-5.7433,0.1427,-27.4949,2.5245,Val317/Can349(-2.40); Val491/Can523(-1.89); Ala495/Can527(-1.63); Ser498/Can530(-1.31); Leu320/Can352(-1.16),6.92,7.94,83.4,96.5,0.246,0.394
+Celecoxib - PTGS2,-50.54,2.39,-32.1,4.2,47.15,2.65,-7.05,0.14,-42.54,2.78,Leu320/Can352(-3.42); Val491/Can523(-2.37); Phe486/Can518(-2.20); Ala495/Can527(-2.08); Ser321/Can353(-1.94),-5.95,-1.04,63.1,83.9,0.139,0.278

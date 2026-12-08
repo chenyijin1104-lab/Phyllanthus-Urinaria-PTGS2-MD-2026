@@ -1,0 +1,22 @@
+source leaprc.protein.ff14SB
+source leaprc.gaff2
+source leaprc.water.tip3p
+loadamberparams lig.frcmod
+EBC = loadmol2 lig_gaff2.mol2
+prot = loadpdb protein_chainA.pdb
+
+bond prot.36.SG prot.47.SG
+bond prot.37.SG prot.160.SG
+bond prot.41.SG prot.57.SG
+bond prot.59.SG prot.69.SG
+bond prot.570.SG prot.576.SG
+
+com = combine {prot EBC}
+
+solvatebox com TIP3PBOX 12.0
+addIonsRand com Na+ 0
+addIonsRand com Cl- 0
+
+saveamberparm com complex_solv.prmtop complex_solv.inpcrd
+savepdb com complex_solv.pdb
+quit
