@@ -227,7 +227,7 @@ def build_fig10():
     banner(0.6, y1 + h1 - 0.38, 14.8, 0.38, "Tier I · In Silico Chemical Screening (Computed): Phytochemical Leads & Preliminary ADMET Profile", "#2980B9")
     for x0, w0, title, body in [
         (xA, wA, "Botanical Source: Phyllanthus urinaria L.",
-         "• Taxonomic Verification: Family Phyllanthaceae (POWO)\n• Medicinal Material: Dried whole herb (Herba Phyllanthi)\n• Target Intersection: 25/31 genes vs. liver fibrosis ($P = 6.46\\times 10^{-10}$)\n• Negative Findings: TGF-β–Smad & ECM targets absent from input"),
+         "• Taxonomic Verification: Family Phyllanthaceae (POWO)\n• Medicinal Material: Dried whole herb (Herba Phyllanthi)\n• Target Intersection: 25/31 vs. fibrosis ($P = 3.91\\times 10^{-10}$, OR = 11.72)\n• Negative Findings: TGF-β–Smad & ECM targets absent from input"),
         (xB, wB, "Lead 1: (−)-Catechin (PubChem CID: 73160)",
          "• Class: Flavan-3-ol polyphenol (MW = 290.27 g/mol)\n• TCMSP Screening: OB = 54.83%, DL = 0.24 (Pass)\n• Preliminary ADMET: Predicted DILI/hERG/Ames negative\n• Acute Toxicity Model: ProTox-II Class V (requires PK validation)"),
         (xC, wC, "Lead 2: Ethyl Brevifolincarboxylate (CID: 5487248)",

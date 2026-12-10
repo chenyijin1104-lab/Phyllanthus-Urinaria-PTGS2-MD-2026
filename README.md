@@ -1,6 +1,6 @@
 # Computational Dissection of Putative Antifibrotic Targets and PTGS2 Binding Modes of *Phyllanthus urinaria* via Cheminformatics, Co-Crystal-Validated Docking, and Celecoxib-Benchmarked Triplicate Molecular Dynamics
 
-> **Status:** Reproducibility archive for *Frontiers in Chemistry* (Specialty Section: *Theoretical and Computational Chemistry*, Manuscript ID: `2039577`, R1 Revised Edition).
+> **Status:** Reproducibility archive for *Frontiers in Chemistry* (Specialty Section: *Theoretical and Computational Chemistry*, Manuscript ID: `2039577`, Round 2 Revised Edition).
 
 ## Authors
 **Yijin Chen**<sup>1</sup>, **Xiangke Zhuang**<sup>1</sup>, **Weiqu Yuan**<sup>2\*</sup>, **Danping Huang**<sup>1\*</sup>
@@ -22,14 +22,18 @@ This repository provides the curated cheminformatics and external sensitivity da
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | **(−)-Catechin – PTGS2** | 1.67 ± 0.35 (0.12) | −28.68 ± 2.88 | −32.25 ± 3.23 | +14.22 / +15.29 | −14.46 / −13.38 |
 | **EBC – PTGS2** | 1.82 ± 0.11 (0.21) | −27.89 ± 0.48 | −27.84 ± 0.61 | +12.06 / +11.13 | −15.83 / −16.76 |
-| **Celecoxib – PTGS2 (Control)** | 1.63 ± 0.06 (0.08) | −42.29 ± 0.72 | −48.02 ± 0.97 | +10.47 / +15.89 | −31.82 / −26.40 |
+| **Celecoxib – PTGS2 (Control)** | 1.63 ± 0.06 (0.08) | −42.29 ± 0.72 | −48.02 ± 0.97 | +10.47 / +15.89 | −31.81 / −26.40 |
 
-### Table 3. Tier 2 Physiological `3 × 60 ns` (`180 ns` Dimer / `360 ns` Dual-Protomer) `5KIR` Ferric-Heme Homodimer Holoenzyme (`0.15 M NaCl`)
-| Holoenzyme Complex (`1,102` aa, `10 CYX`, `2 His388–Fe(III)–PPIX`) | Dimer BB RMSD (Å) | Ferric Heme RMSD (Å) | Protomer A / B ΔG<sub>eff,igb=2</sub> (kcal/mol) | Dual-Protomer Mean ΔG<sub>eff,igb=2</sub> (kcal/mol) | Dual-Protomer Mean ΔG<sub>eff,igb=5</sub> (kcal/mol) |
+*(Note: Paired differences `Δ((−)-catechin − EBC)` across monomer `N = 3` models are `−0.78 kcal/mol` under `igb = 2` [Welch 95% CI `−7.70` to `+6.13`, `P = 0.686`], `−4.41 kcal/mol` under `igb = 5` [`P = 0.138`], reversing to `+1.37 kcal/mol` under IE [`P = 0.697`] and `+3.37 kcal/mol` under pocket NMA [`P = 0.085`]; Celecoxib ranks #1 across all 6 models by `> 10 kcal/mol`. Exact target-overlap enrichment on the `N = 20,441` Ensembl GRCh38 coding universe `[25, 6; 5,351, 15,059]`: two-sided Fisher `P = 3.91 × 10⁻¹⁰`, conditional MLE `OR = 11.72` [exact 95% CI `4.69–34.97`], sample cross-product `OR = 11.73` [Woolf 95% CI `4.81–28.60`].)*
+
+### Table 3. Tier 2 Physiological `3 × 60 ns` (`N = 1` Trajectory/Ligand; `180 ns` Dimer / `360 ns` Dual-Protomer) `5KIR` Ferric-Heme Homodimer Holoenzyme (`0.15 M NaCl`)
+| Holoenzyme Complex (`1,102` aa, `10 CYX`, `2 His388–Fe(III)–PPIX`) | Dimer BB RMSD (Å) | Ferric Heme RMSD (Å) | Protomer A / B ΔG<sub>eff,igb=2</sub> (Mean ± frame SD, 51 snapshots) | Dual-Protomer Mean ΔG<sub>eff,igb=2</sub> (kcal/mol)* | Dual-Protomer Mean ΔG<sub>eff,igb=5</sub> (kcal/mol)* |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **(−)-Catechin – 5KIR Holo-Dimer** | 1.47 ± 0.27 | 1.25 ± 0.33 | −19.15 / −16.62 | −17.88 ± 1.79 | −23.84 ± 2.30 |
-| **EBC – 5KIR Holo-Dimer** | 1.30 ± 0.21 | 1.73 ± 0.93 | −23.58 / −24.80 | −24.19 ± 0.86 | −23.27 ± 1.14 |
-| **Celecoxib – 5KIR Holo-Dimer (Control)** | 1.36 ± 0.26 | 1.42 ± 1.12 | −42.57 / −41.97 | −42.27 ± 0.42 | −47.82 ± 0.98 |
+| **(−)-Catechin – 5KIR Holo-Dimer** | 1.47 ± 0.27 | 1.25 ± 0.33 | −19.15 ± 3.24 / −16.62 ± 3.07 | −17.88 ± 1.79 | −23.84 ± 2.30 (A:−25.46±3.79 / B:−22.22±3.76) |
+| **EBC – 5KIR Holo-Dimer** | 1.30 ± 0.21 | 1.73 ± 0.93 | −23.58 ± 2.29 / −24.80 ± 2.89 | −24.19 ± 0.86 | −23.27 ± 1.14 (A:−22.47±2.45 / B:−24.08±3.05) |
+| **Celecoxib – 5KIR Holo-Dimer (Control)** | 1.36 ± 0.26 | 1.42 ± 1.12 | −42.57 ± 6.70 / −41.97 ± 10.93 | −42.27 ± 0.42 | −47.82 ± 0.97 (A:−48.51±7.65 / B:−47.13±12.27) |
+
+*(\*Dual-protomer `±` denotes dispersion across the two coupled protomers within `N = 1` homodimer trajectory, not independent replicate SD. Replicate-level `10–100 ns` off-diagonal pocket DCCM and common 551-Cα PCA basin recurrence (`BC` overlap) across all 3 ligands are archived in `05_r1_validation_and_sensitivity/r2_reconciliation_and_common_pca/` and rendered in `Figure S11.png`.)*
 
 *(Canonical human COX-2 catalytic-domain numbering offset relative to 5KIR Chain A Amber indexing: `Canonical ResID = Amber ResID + 32`, e.g., Amber `Val491` = Canonical `Val523`; five native covalent disulfides per protomer: `Cys36–Cys47`, `Cys37–Cys159`, `Cys41–Cys57`, `Cys59–Cys69`, `Cys569–Cys575`. Off-diagonal DCCM C<sub>ij</sub> is computed across all 4,422 unique `i ≠ j` pairs of the 67 catalytic gorge residues `Amber 315–355 & 480–505`.)*
 
@@ -47,7 +51,7 @@ Phyllanthus-Urinaria-PTGS2-MD-2026/
 │   ├── ligand_gaff2_mol2/          # AM1-BCC / GAFF2 ligand .mol2 structures
 │   └── position_restraints/        # Protein & ligand position restraint .itp files
 ├── 04_results_data/
-│   ├── figures_r1_600dpi/          # Publication 600-DPI Figures 1–10 and Supplementary Figures S8–S10
+│   ├── figures_r1_600dpi/          # Publication 600-DPI Figures 1–10 (incl. reconciled Fig. 10) and Supplementary Figures S8–S11
 │   ├── md_triplicate_xvg/          # Authentic baseline 9-trajectory GROMACS .xvg time-series
 │   ├── md_triplicate_csv/          # Baseline triplicate CSV exports (RMSD, RMSF, Rg, H-bonds)
 │   ├── mmgbsa/                     # Baseline 101-frame MM-GBSA (igb=2) summaries & full 551-residue decomposition CSVs
@@ -59,6 +63,7 @@ Phyllanthus-Urinaria-PTGS2-MD-2026/
 │   ├── celecoxib_3rep_validation_summary.json  # 3-replicate Celecoxib MM-GBSA & independent vs. pooled (12,003-frame) PCA/DCCM
 │   ├── r1_31targets_and_kegg_provenance.json   # Complete 31-target provenance & 11-hub KEGG exact gene overlaps
 │   ├── r1_sensitivity_summary.json             # Open Targets (HP_0001395 & MONDO_0005155) & PubChem BioAssay sensitivity tables
+│   ├── r2_reconciliation_and_common_pca/       # R2 6-model reconciliation, exact Fisher N=20,441, compound-by-source & common-PCA projections
 │   └── 1080ns_holoenzyme_and_100ns_suite/
 │       ├── 5KIR_propka3.pka                    # PROPKA v3.5.1 pH 7.4 empirical titration output
 │       ├── propka3_5KIR_active_site_summary.csv/.json

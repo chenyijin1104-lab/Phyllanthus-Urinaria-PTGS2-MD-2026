@@ -1,0 +1,779 @@
+{
+  "point1_and_4_energy_models": [
+    {
+      "model": "Monomer 50–100 ns ΔGeff (igb=2)",
+      "cel": {
+        "mean": -42.29,
+        "sd": 0.72,
+        "reps": [
+          -42.6,
+          -41.46,
+          -42.8
+        ]
+      },
+      "cat": {
+        "mean": -28.68,
+        "sd": 2.88,
+        "reps": [
+          -26.37,
+          -27.74,
+          -31.91
+        ]
+      },
+      "ebc": {
+        "mean": -27.89,
+        "sd": 0.48,
+        "reps": [
+          -27.67,
+          -28.44,
+          -27.56
+        ]
+      },
+      "diff_cat_minus_ebc": -0.78,
+      "se_diff": 1.69,
+      "welch_95ci": [
+        -7.7,
+        6.13
+      ],
+      "welch_p": 0.6859,
+      "phytochem_order": "(−)-Catechin (Δ = -0.78 kcal/mol)",
+      "uncertainty_source": "Replicate-level SD across N = 3 independent 100 ns trajectories"
+    },
+    {
+      "model": "Monomer 50–100 ns ΔGeff (igb=5)",
+      "cel": {
+        "mean": -48.02,
+        "sd": 0.97,
+        "reps": [
+          -48.07,
+          -47.02,
+          -48.95
+        ]
+      },
+      "cat": {
+        "mean": -32.25,
+        "sd": 3.23,
+        "reps": [
+          -29.88,
+          -30.94,
+          -35.93
+        ]
+      },
+      "ebc": {
+        "mean": -27.84,
+        "sd": 0.61,
+        "reps": [
+          -27.77,
+          -28.48,
+          -27.26
+        ]
+      },
+      "diff_cat_minus_ebc": -4.41,
+      "se_diff": 1.9,
+      "welch_95ci": [
+        -12.08,
+        3.26
+      ],
+      "welch_p": 0.1376,
+      "phytochem_order": "(−)-Catechin (Δ = -4.41 kcal/mol)",
+      "uncertainty_source": "Replicate-level SD across N = 3 independent 100 ns trajectories"
+    },
+    {
+      "model": "Monomer 50–100 ns ΔGbind,IE",
+      "cel": {
+        "mean": -31.81,
+        "sd": 1.18,
+        "reps": [
+          -31.1,
+          -31.16,
+          -33.18
+        ]
+      },
+      "cat": {
+        "mean": -14.46,
+        "sd": 4.87,
+        "reps": [
+          -11.03,
+          -12.3,
+          -20.04
+        ]
+      },
+      "ebc": {
+        "mean": -15.83,
+        "sd": 2.72,
+        "reps": [
+          -13.61,
+          -15.02,
+          -18.86
+        ]
+      },
+      "diff_cat_minus_ebc": 1.37,
+      "se_diff": 3.22,
+      "welch_95ci": [
+        -8.64,
+        11.39
+      ],
+      "welch_p": 0.6974,
+      "phytochem_order": "EBC (Δ = +1.37 kcal/mol)",
+      "uncertainty_source": "Replicate-level SD across N = 3 trajectories (ΔGeff,igb=2 − TΔSIE)"
+    },
+    {
+      "model": "Monomer 50–100 ns ΔGbind,NMA,pock",
+      "cel": {
+        "mean": -26.4,
+        "sd": 4.24,
+        "reps": [
+          -29.53,
+          -21.57,
+          -28.1
+        ]
+      },
+      "cat": {
+        "mean": -13.38,
+        "sd": 1.71,
+        "reps": [
+          -12.76,
+          -12.07,
+          -15.31
+        ]
+      },
+      "ebc": {
+        "mean": -16.76,
+        "sd": 1.9,
+        "reps": [
+          -15.05,
+          -18.81,
+          -16.41
+        ]
+      },
+      "diff_cat_minus_ebc": 3.37,
+      "se_diff": 1.48,
+      "welch_95ci": [
+        -0.74,
+        7.49
+      ],
+      "welch_p": 0.085,
+      "phytochem_order": "EBC (Δ = +3.37 kcal/mol)",
+      "uncertainty_source": "Replicate-level SD across N = 3 trajectories (ΔGeff,igb=2 − TΔSNMA,pock)"
+    },
+    {
+      "model": "Homodimer 10–60 ns ΔGeff (igb=2)",
+      "cel": {
+        "dual_mean": -42.27,
+        "prot_sd": 0.42,
+        "protA": {
+          "mean": -42.57,
+          "frame_sd": 6.7
+        },
+        "protB": {
+          "mean": -41.97,
+          "frame_sd": 10.93
+        }
+      },
+      "cat": {
+        "dual_mean": -17.88,
+        "prot_sd": 1.79,
+        "protA": {
+          "mean": -19.15,
+          "frame_sd": 3.24
+        },
+        "protB": {
+          "mean": -16.62,
+          "frame_sd": 3.07
+        }
+      },
+      "ebc": {
+        "dual_mean": -24.19,
+        "prot_sd": 0.86,
+        "protA": {
+          "mean": -23.58,
+          "frame_sd": 2.29
+        },
+        "protB": {
+          "mean": -24.8,
+          "frame_sd": 2.89
+        }
+      },
+      "diff_cat_minus_ebc": 6.3,
+      "diff_protA": 4.42,
+      "diff_protB": 8.18,
+      "phytochem_order": "EBC (Δ = +6.30; ProtA +4.42, ProtB +8.18)",
+      "uncertainty_source": "Within-trajectory dispersion (SD of 2 coupled protomers in N = 1 homodimer run); per-protomer ± denotes frame-level SD across 51 snapshots"
+    },
+    {
+      "model": "Homodimer 10–60 ns ΔGeff (igb=5)",
+      "cel": {
+        "dual_mean": -47.82,
+        "prot_sd": 0.97,
+        "protA": {
+          "mean": -48.51,
+          "frame_sd": 7.65
+        },
+        "protB": {
+          "mean": -47.13,
+          "frame_sd": 12.27
+        }
+      },
+      "cat": {
+        "dual_mean": -23.84,
+        "prot_sd": 2.3,
+        "protA": {
+          "mean": -25.46,
+          "frame_sd": 3.79
+        },
+        "protB": {
+          "mean": -22.22,
+          "frame_sd": 3.76
+        }
+      },
+      "ebc": {
+        "dual_mean": -23.27,
+        "prot_sd": 1.14,
+        "protA": {
+          "mean": -22.47,
+          "frame_sd": 2.45
+        },
+        "protB": {
+          "mean": -24.08,
+          "frame_sd": 3.05
+        }
+      },
+      "diff_cat_minus_ebc": -0.57,
+      "diff_protA": -3.0,
+      "diff_protB": 1.86,
+      "phytochem_order": "(−)-Catechin (Δ = -0.57; ProtA -3.00, ProtB +1.86)",
+      "uncertainty_source": "Within-trajectory dispersion (SD of 2 coupled protomers in N = 1 homodimer run); per-protomer ± denotes frame-level SD across 51 snapshots"
+    }
+  ],
+  "point2_fisher_exact": {
+    "universe_N": 20441,
+    "contingency_table": {
+      "a_both": 25,
+      "b_herb_only": 6,
+      "c_disease_only": 5351,
+      "d_neither": 15059
+    },
+    "two_sided_fisher_p": 3.912476730541846e-10,
+    "one_sided_fisher_p": 3.912476730541846e-10,
+    "conditional_mle_or": 11.7244,
+    "conditional_exact_95ci": [
+      4.6918,
+      34.9653
+    ],
+    "sample_cross_product_or": 11.726,
+    "woolf_95ci": [
+      4.8079,
+      28.5988
+    ],
+    "fold_enrichment": 3.07,
+    "r_command": "fisher.test(matrix(c(25, 6, 5351, 15059), nrow = 2, byrow = TRUE), alternative = 'two.sided')",
+    "python_command": "scipy.stats.fisher_exact([[25, 6], [5351, 15059]], alternative='two-sided'); scipy.stats.contingency.odds_ratio([[25, 6], [5351, 15059]], kind='conditional').confidence_interval(0.95)"
+  },
+  "point3_replicate_pca_dccm": {
+    "10_100ns": {
+      "cat": {
+        "dccm_replicates": {
+          "Rep1": {
+            "pocket_67_offdiag": 0.1838,
+            "loop_480_505_offdiag": 0.3096
+          },
+          "Rep2": {
+            "pocket_67_offdiag": 0.2071,
+            "loop_480_505_offdiag": 0.381
+          },
+          "Rep3": {
+            "pocket_67_offdiag": 0.1498,
+            "loop_480_505_offdiag": 0.2746
+          }
+        },
+        "dccm_rep_mean_sd": {
+          "pocket_mean": 0.18,
+          "pocket_sd": 0.029,
+          "loop_mean": 0.322,
+          "loop_sd": 0.054
+        },
+        "dccm_pooled": {
+          "pocket_67_offdiag": 0.1573,
+          "loop_480_505_offdiag": 0.2889
+        },
+        "common_pca_top2_evals": [
+          165.54,
+          110.12
+        ],
+        "pooled_global_min_pc1_pc2": [
+          6.57,
+          -7.42
+        ],
+        "pooled_basin_1_0kcal_pct": 80.5,
+        "replicates_on_common_pca": {
+          "Rep1": {
+            "pc1_mean": 6.59,
+            "pc1_sd": 3.84,
+            "pc2_mean": -8.08,
+            "pc2_sd": 4.67,
+            "in_pooled_basin_1_0kcal_pct": 95.6,
+            "in_pooled_basin_1_5kcal_pct": 97.2
+          },
+          "Rep2": {
+            "pc1_mean": -17.08,
+            "pc1_sd": 5.22,
+            "pc2_mean": -0.39,
+            "pc2_sd": 11.65,
+            "in_pooled_basin_1_0kcal_pct": 55.2,
+            "in_pooled_basin_1_5kcal_pct": 90.1
+          },
+          "Rep3": {
+            "pc1_mean": 10.49,
+            "pc1_sd": 3.15,
+            "pc2_mean": 8.48,
+            "pc2_sd": 6.04,
+            "in_pooled_basin_1_0kcal_pct": 90.6,
+            "in_pooled_basin_1_5kcal_pct": 98.3
+          }
+        },
+        "pairwise_bhattacharyya_overlap": {
+          "R1-R2": 0.043,
+          "R1-R3": 0.109,
+          "R2-R3": 0.0
+        },
+        "pairwise_centroid_dist_A": {
+          "R1-R2": 24.88,
+          "R1-R3": 17.02,
+          "R2-R3": 28.96
+        }
+      },
+      "ebc": {
+        "dccm_replicates": {
+          "Rep1": {
+            "pocket_67_offdiag": 0.1627,
+            "loop_480_505_offdiag": 0.3584
+          },
+          "Rep2": {
+            "pocket_67_offdiag": 0.1964,
+            "loop_480_505_offdiag": 0.4217
+          },
+          "Rep3": {
+            "pocket_67_offdiag": 0.2475,
+            "loop_480_505_offdiag": 0.4652
+          }
+        },
+        "dccm_rep_mean_sd": {
+          "pocket_mean": 0.202,
+          "pocket_sd": 0.043,
+          "loop_mean": 0.415,
+          "loop_sd": 0.054
+        },
+        "dccm_pooled": {
+          "pocket_67_offdiag": 0.219,
+          "loop_480_505_offdiag": 0.4129
+        },
+        "common_pca_top2_evals": [
+          287.22,
+          130.08
+        ],
+        "pooled_global_min_pc1_pc2": [
+          -11.7,
+          23.0
+        ],
+        "pooled_basin_1_0kcal_pct": 88.0,
+        "replicates_on_common_pca": {
+          "Rep1": {
+            "pc1_mean": 14.83,
+            "pc1_sd": 6.71,
+            "pc2_mean": -1.45,
+            "pc2_sd": 7.24,
+            "in_pooled_basin_1_0kcal_pct": 87.8,
+            "in_pooled_basin_1_5kcal_pct": 95.0
+          },
+          "Rep2": {
+            "pc1_mean": -17.73,
+            "pc1_sd": 10.23,
+            "pc2_mean": -7.63,
+            "pc2_sd": 5.09,
+            "in_pooled_basin_1_0kcal_pct": 87.8,
+            "in_pooled_basin_1_5kcal_pct": 97.8
+          },
+          "Rep3": {
+            "pc1_mean": 2.9,
+            "pc1_sd": 13.07,
+            "pc2_mean": 9.09,
+            "pc2_sd": 13.05,
+            "in_pooled_basin_1_0kcal_pct": 88.4,
+            "in_pooled_basin_1_5kcal_pct": 96.7
+          }
+        },
+        "pairwise_bhattacharyya_overlap": {
+          "R1-R2": 0.089,
+          "R1-R3": 0.708,
+          "R2-R3": 0.111
+        },
+        "pairwise_centroid_dist_A": {
+          "R1-R2": 33.14,
+          "R1-R3": 15.92,
+          "R2-R3": 26.56
+        }
+      },
+      "cel": {
+        "dccm_replicates": {
+          "Rep1": {
+            "pocket_67_offdiag": 0.1436,
+            "loop_480_505_offdiag": 0.27
+          },
+          "Rep2": {
+            "pocket_67_offdiag": 0.2317,
+            "loop_480_505_offdiag": 0.361
+          },
+          "Rep3": {
+            "pocket_67_offdiag": 0.157,
+            "loop_480_505_offdiag": 0.3132
+          }
+        },
+        "dccm_rep_mean_sd": {
+          "pocket_mean": 0.177,
+          "pocket_sd": 0.047,
+          "loop_mean": 0.315,
+          "loop_sd": 0.046
+        },
+        "dccm_pooled": {
+          "pocket_67_offdiag": 0.1662,
+          "loop_480_505_offdiag": 0.3102
+        },
+        "common_pca_top2_evals": [
+          88.8,
+          58.63
+        ],
+        "pooled_global_min_pc1_pc2": [
+          4.8,
+          -7.85
+        ],
+        "pooled_basin_1_0kcal_pct": 91.2,
+        "replicates_on_common_pca": {
+          "Rep1": {
+            "pc1_mean": 4.09,
+            "pc1_sd": 4.89,
+            "pc2_mean": -7.28,
+            "pc2_sd": 4.81,
+            "in_pooled_basin_1_0kcal_pct": 87.8,
+            "in_pooled_basin_1_5kcal_pct": 98.3
+          },
+          "Rep2": {
+            "pc1_mean": -9.72,
+            "pc1_sd": 8.65,
+            "pc2_mean": 2.64,
+            "pc2_sd": 5.02,
+            "in_pooled_basin_1_0kcal_pct": 92.3,
+            "in_pooled_basin_1_5kcal_pct": 98.9
+          },
+          "Rep3": {
+            "pc1_mean": 5.63,
+            "pc1_sd": 5.05,
+            "pc2_mean": 4.64,
+            "pc2_sd": 6.82,
+            "in_pooled_basin_1_0kcal_pct": 93.4,
+            "in_pooled_basin_1_5kcal_pct": 97.8
+          }
+        },
+        "pairwise_bhattacharyya_overlap": {
+          "R1-R2": 0.096,
+          "R1-R3": 0.505,
+          "R2-R3": 0.394
+        },
+        "pairwise_centroid_dist_A": {
+          "R1-R2": 17.01,
+          "R1-R3": 12.02,
+          "R2-R3": 15.48
+        }
+      }
+    },
+    "50_100ns": {
+      "cat": {
+        "dccm_replicates": {
+          "Rep1": {
+            "pocket_67_offdiag": 0.1766,
+            "loop_480_505_offdiag": 0.2808
+          },
+          "Rep2": {
+            "pocket_67_offdiag": 0.2591,
+            "loop_480_505_offdiag": 0.4492
+          },
+          "Rep3": {
+            "pocket_67_offdiag": 0.1947,
+            "loop_480_505_offdiag": 0.3441
+          }
+        },
+        "dccm_rep_mean_sd": {
+          "pocket_mean": 0.21,
+          "pocket_sd": 0.043,
+          "loop_mean": 0.358,
+          "loop_sd": 0.085
+        },
+        "dccm_pooled": {
+          "pocket_67_offdiag": 0.1626,
+          "loop_480_505_offdiag": 0.2987
+        },
+        "common_pca_top2_evals": [
+          208.32,
+          135.0
+        ],
+        "pooled_global_min_pc1_pc2": [
+          13.92,
+          4.42
+        ],
+        "pooled_basin_1_0kcal_pct": 82.5,
+        "replicates_on_common_pca": {
+          "Rep1": {
+            "pc1_mean": 5.73,
+            "pc1_sd": 3.3,
+            "pc2_mean": -9.51,
+            "pc2_sd": 5.08,
+            "in_pooled_basin_1_0kcal_pct": 93.1,
+            "in_pooled_basin_1_5kcal_pct": 99.0
+          },
+          "Rep2": {
+            "pc1_mean": -19.36,
+            "pc1_sd": 4.06,
+            "pc2_mean": 2.89,
+            "pc2_sd": 14.55,
+            "in_pooled_basin_1_0kcal_pct": 60.4,
+            "in_pooled_basin_1_5kcal_pct": 95.0
+          },
+          "Rep3": {
+            "pc1_mean": 13.63,
+            "pc1_sd": 2.19,
+            "pc2_mean": 6.61,
+            "pc2_sd": 5.27,
+            "in_pooled_basin_1_0kcal_pct": 94.1,
+            "in_pooled_basin_1_5kcal_pct": 100.0
+          }
+        },
+        "pairwise_bhattacharyya_overlap": {
+          "R1-R2": 0.0,
+          "R1-R3": 0.046,
+          "R2-R3": 0.0
+        },
+        "pairwise_centroid_dist_A": {
+          "R1-R2": 27.98,
+          "R1-R3": 17.95,
+          "R2-R3": 33.19
+        }
+      },
+      "ebc": {
+        "dccm_replicates": {
+          "Rep1": {
+            "pocket_67_offdiag": 0.143,
+            "loop_480_505_offdiag": 0.3263
+          },
+          "Rep2": {
+            "pocket_67_offdiag": 0.1772,
+            "loop_480_505_offdiag": 0.3656
+          },
+          "Rep3": {
+            "pocket_67_offdiag": 0.2202,
+            "loop_480_505_offdiag": 0.3799
+          }
+        },
+        "dccm_rep_mean_sd": {
+          "pocket_mean": 0.18,
+          "pocket_sd": 0.039,
+          "loop_mean": 0.357,
+          "loop_sd": 0.028
+        },
+        "dccm_pooled": {
+          "pocket_67_offdiag": 0.212,
+          "loop_480_505_offdiag": 0.3677
+        },
+        "common_pca_top2_evals": [
+          347.61,
+          164.23
+        ],
+        "pooled_global_min_pc1_pc2": [
+          5.72,
+          20.0
+        ],
+        "pooled_basin_1_0kcal_pct": 80.5,
+        "replicates_on_common_pca": {
+          "Rep1": {
+            "pc1_mean": -21.41,
+            "pc1_sd": 6.82,
+            "pc2_mean": -5.96,
+            "pc2_sd": 4.87,
+            "in_pooled_basin_1_0kcal_pct": 77.2,
+            "in_pooled_basin_1_5kcal_pct": 94.1
+          },
+          "Rep2": {
+            "pc1_mean": 20.17,
+            "pc1_sd": 4.95,
+            "pc2_mean": -9.84,
+            "pc2_sd": 5.24,
+            "in_pooled_basin_1_0kcal_pct": 83.2,
+            "in_pooled_basin_1_5kcal_pct": 99.0
+          },
+          "Rep3": {
+            "pc1_mean": 1.24,
+            "pc1_sd": 10.35,
+            "pc2_mean": 15.8,
+            "pc2_sd": 7.8,
+            "in_pooled_basin_1_0kcal_pct": 81.2,
+            "in_pooled_basin_1_5kcal_pct": 93.1
+          }
+        },
+        "pairwise_bhattacharyya_overlap": {
+          "R1-R2": 0.0,
+          "R1-R3": 0.272,
+          "R2-R3": 0.0
+        },
+        "pairwise_centroid_dist_A": {
+          "R1-R2": 41.76,
+          "R1-R3": 31.4,
+          "R2-R3": 31.86
+        }
+      },
+      "cel": {
+        "dccm_replicates": {
+          "Rep1": {
+            "pocket_67_offdiag": 0.1912,
+            "loop_480_505_offdiag": 0.3279
+          },
+          "Rep2": {
+            "pocket_67_offdiag": 0.1981,
+            "loop_480_505_offdiag": 0.3386
+          },
+          "Rep3": {
+            "pocket_67_offdiag": 0.178,
+            "loop_480_505_offdiag": 0.3009
+          }
+        },
+        "dccm_rep_mean_sd": {
+          "pocket_mean": 0.189,
+          "pocket_sd": 0.01,
+          "loop_mean": 0.322,
+          "loop_sd": 0.019
+        },
+        "dccm_pooled": {
+          "pocket_67_offdiag": 0.1519,
+          "loop_480_505_offdiag": 0.289
+        },
+        "common_pca_top2_evals": [
+          87.73,
+          69.17
+        ],
+        "pooled_global_min_pc1_pc2": [
+          -4.48,
+          7.7
+        ],
+        "pooled_basin_1_0kcal_pct": 85.8,
+        "replicates_on_common_pca": {
+          "Rep1": {
+            "pc1_mean": -5.39,
+            "pc1_sd": 3.86,
+            "pc2_mean": 4.36,
+            "pc2_sd": 7.03,
+            "in_pooled_basin_1_0kcal_pct": 91.1,
+            "in_pooled_basin_1_5kcal_pct": 97.0
+          },
+          "Rep2": {
+            "pc1_mean": 10.91,
+            "pc1_sd": 7.46,
+            "pc2_mean": -3.26,
+            "pc2_sd": 7.76,
+            "in_pooled_basin_1_0kcal_pct": 76.2,
+            "in_pooled_basin_1_5kcal_pct": 99.0
+          },
+          "Rep3": {
+            "pc1_mean": -5.52,
+            "pc1_sd": 3.87,
+            "pc2_mean": -1.1,
+            "pc2_sd": 8.29,
+            "in_pooled_basin_1_0kcal_pct": 90.1,
+            "in_pooled_basin_1_5kcal_pct": 99.0
+          }
+        },
+        "pairwise_bhattacharyya_overlap": {
+          "R1-R2": 0.082,
+          "R1-R3": 0.849,
+          "R2-R3": 0.189
+        },
+        "pairwise_centroid_dist_A": {
+          "R1-R2": 17.99,
+          "R1-R3": 5.47,
+          "R2-R3": 16.57
+        }
+      }
+    }
+  },
+  "point5_compound_by_source": {
+    "matrix": [
+      {
+        "compound": "(−)-Catechin",
+        "cid": 73160,
+        "inchikey": "PFTAWBLQPZVEMU-HIFRSBDPSA-N",
+        "tcmsp_curated_n": 10,
+        "tcmsp_ptgs2": "Yes (curated)",
+        "tcmsp_targets": [
+          "CALM1",
+          "ESR1",
+          "FASN",
+          "HSP90AA1",
+          "KLF7",
+          "NCOA2",
+          "PPARG",
+          "PRKACA",
+          "PTGS1",
+          "PTGS2"
+        ],
+        "swisstarget_predicted": "Not applied (TCMSP-curated stratum)",
+        "pubchem_bioassay_total_active": "87 total / 6 active",
+        "pubchem_ptgs_evidence": "0 human PTGS2 records; 1 sheep COX-1 record (AID 333440, IC50 = 30.8 μM, Unspecified)"
+      },
+      {
+        "compound": "(+)-Catechin",
+        "cid": 9064,
+        "inchikey": "PFTAWBLQPZVEMU-DZGCQCFKSA-N",
+        "tcmsp_curated_n": 10,
+        "tcmsp_ptgs2": "Yes (curated)",
+        "tcmsp_targets": [
+          "CALM1",
+          "CAT",
+          "ESR1",
+          "HAS2",
+          "HSP90AA1",
+          "NCOA2",
+          "PRKACA",
+          "PTGS1",
+          "PTGS2",
+          "RXRA"
+        ],
+        "swisstarget_predicted": "Not applied (TCMSP-curated stratum)",
+        "pubchem_bioassay_total_active": "1,063 total / 52 active",
+        "pubchem_ptgs_evidence": "Human PTGS2 AID 1961827: AC50 > 30 μM (Unspecified); Rat Ptgs1 AID 1961825: AC50 = 1.49 μM (Active); Sheep COX-1 AID 333440: IC50 = 20.2 μM"
+      },
+      {
+        "compound": "Ethyl brevifolincarboxylate (EBC)",
+        "cid": 5487248,
+        "inchikey": "JSEPSLOCPQODTM-UHFFFAOYSA-N",
+        "tcmsp_curated_n": 4,
+        "tcmsp_ptgs2": "Yes (curated)",
+        "tcmsp_targets": [
+          "AR",
+          "DPP4",
+          "PTGS2",
+          "PTPN1"
+        ],
+        "swisstarget_predicted": "Not applied (TCMSP-curated stratum)",
+        "pubchem_bioassay_total_active": "4 total / 1 active",
+        "pubchem_ptgs_evidence": "0 PTGS1/PTGS2 records in PubChem BioAssay (cellular PGE2 lowering reported in Fang et al. 2008 [Ref. 18])"
+      },
+      {
+        "compound": "Phyllanthin",
+        "cid": 358901,
+        "inchikey": "KFLQGJQSLUYUBF-WOJBJXKFSA-N",
+        "tcmsp_curated_n": 0,
+        "tcmsp_ptgs2": "None (0 curated entries in TCMSP v2.3)",
+        "tcmsp_targets": [],
+        "swisstarget_predicted": "16 genes (top-15 entries; PTGS2 Rank 15, p = 0.5702)",
+        "pubchem_bioassay_total_active": "61 total / 0 active",
+        "pubchem_ptgs_evidence": "0 PTGS1/PTGS2 records in PubChem BioAssay"
+      }
+    ]
+  }
+}
