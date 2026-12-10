@@ -45,8 +45,8 @@ def compute_point1_and_point4():
     mono_specs = [
         ("Monomer 50–100 ns ΔGeff (igb=2)", lambda r: r["igb2_50_100"]["DELTA TOTAL"]["mean"], "Replicate-level SD across N = 3 independent 100 ns trajectories"),
         ("Monomer 50–100 ns ΔGeff (igb=5)", lambda r: r["igb5_50_100"]["DELTA TOTAL"]["mean"], "Replicate-level SD across N = 3 independent 100 ns trajectories"),
-        ("Monomer 50–100 ns ΔGbind,IE", lambda r: r["dG_bind_IE_kcal"], "Replicate-level SD across N = 3 trajectories (ΔGeff,igb=2 − TΔSIE)"),
-        ("Monomer 50–100 ns ΔGbind,NMA,pock", lambda r: r["dG_bind_pocketNMA_kcal"], "Replicate-level SD across N = 3 trajectories (ΔGeff,igb=2 − TΔSNMA,pock)"),
+        ("Monomer 50–100 ns ΔGbind,IE", lambda r: r["igb2_50_100"]["DELTA TOTAL"]["mean"] + r["ie_and_acf"]["minus_TdS_IE_kcal"], "Replicate-level SD across N = 3 trajectories (ΔGeff,igb=2 − TΔSIE)"),
+        ("Monomer 50–100 ns ΔGbind,NMA,pock", lambda r: r["igb2_50_100"]["DELTA TOTAL"]["mean"] + r["pocket_nma_26f"]["DELTA_S_total"]["minus_TdS_mean"], "Replicate-level SD across N = 3 trajectories (ΔGeff,igb=2 − TΔSNMA,pock)"),
     ]
     rows = []
     for name, fn, unc_def in mono_specs:
@@ -88,13 +88,13 @@ def compute_point1_and_point4():
         fav = "(−)-Catechin" if diff_ce < -0.5 else ("EBC" if diff_ce > 0.5 else "Virtually tied")
         rows.append({
             "model": gb_lbl,
-            "cel": {"dual_mean": round(l_m, 2), "prot_sd": round(dim["cel"][s_key], 2),
+            "cel": {"dual_mean": round(float((l_a + l_b) / 2.0), 2), "prot_sd": round(float(np.std([l_a, l_b], ddof=1)), 2),
                     "protA": {"mean": round(l_a, 2), "frame_sd": round(dim["cel"][key_a]["DELTA TOTAL"]["sd"], 2)},
                     "protB": {"mean": round(l_b, 2), "frame_sd": round(dim["cel"][key_b]["DELTA TOTAL"]["sd"], 2)}},
-            "cat": {"dual_mean": round(c_m, 2), "prot_sd": round(dim["cat"][s_key], 2),
+            "cat": {"dual_mean": round(float((c_a + c_b) / 2.0), 2), "prot_sd": round(float(np.std([c_a, c_b], ddof=1)), 2),
                     "protA": {"mean": round(c_a, 2), "frame_sd": round(dim["cat"][key_a]["DELTA TOTAL"]["sd"], 2)},
                     "protB": {"mean": round(c_b, 2), "frame_sd": round(dim["cat"][key_b]["DELTA TOTAL"]["sd"], 2)}},
-            "ebc": {"dual_mean": round(e_m, 2), "prot_sd": round(dim["ebc"][s_key], 2),
+            "ebc": {"dual_mean": round(float((e_a + e_b) / 2.0), 2), "prot_sd": round(float(np.std([e_a, e_b], ddof=1)), 2),
                     "protA": {"mean": round(e_a, 2), "frame_sd": round(dim["ebc"][key_a]["DELTA TOTAL"]["sd"], 2)},
                     "protB": {"mean": round(e_b, 2), "frame_sd": round(dim["ebc"][key_b]["DELTA TOTAL"]["sd"], 2)}},
             "diff_cat_minus_ebc": round(diff_ce, 2),

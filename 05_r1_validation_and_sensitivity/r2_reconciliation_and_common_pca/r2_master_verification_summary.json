@@ -81,11 +81,11 @@
     {
       "model": "Monomer 50–100 ns ΔGbind,IE",
       "cel": {
-        "mean": -31.81,
+        "mean": -31.82,
         "sd": 1.18,
         "reps": [
           -31.1,
-          -31.16,
+          -31.17,
           -33.18
         ]
       },
@@ -133,7 +133,7 @@
         "sd": 1.71,
         "reps": [
           -12.76,
-          -12.07,
+          -12.08,
           -15.31
         ]
       },
@@ -184,7 +184,7 @@
       },
       "ebc": {
         "dual_mean": -24.19,
-        "prot_sd": 0.86,
+        "prot_sd": 0.87,
         "protA": {
           "mean": -23.58,
           "frame_sd": 2.29
@@ -204,7 +204,7 @@
       "model": "Homodimer 10–60 ns ΔGeff (igb=5)",
       "cel": {
         "dual_mean": -47.82,
-        "prot_sd": 0.97,
+        "prot_sd": 0.98,
         "protA": {
           "mean": -48.51,
           "frame_sd": 7.65
